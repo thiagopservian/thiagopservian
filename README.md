@@ -24,7 +24,7 @@ work, and run systems at scale to find out what actually breaks.
 | --- | --- | --- |
 | [**Cassandra engine**](https://github.com/Porfolio-Pacheco-Thiago/cassandra-flight-app) | A Cassandra-style distributed database written from scratch — binary protocol, CQL parser, token partitioning, replication, gossip, hinted handoff, read repair — plus a live flight-tracking app on top of it. | Rust |
 | [**Fault-tolerant data pipeline**](https://github.com/Porfolio-Pacheco-Thiago/distributed-systems) | Distributed ETL over a stream of bank transactions with exactly-once results under worker crashes: failure detection, automatic restart and checkpoint recovery. | Python · RabbitMQ · Docker |
-| **SpecForge** *(engineering thesis)* | A language-agnostic CLI that generates property-based test suites for APIs: static analysis of the codebase's AST constrains a multi-provider LLM (Anthropic, OpenAI, Gemini, DeepSeek). | Python · LLMs · AST |
+| **Spec Forge** *(engineering capstone, team of four)* | Finds bugs in REST APIs: Tree-sitter locates each endpoint's handler across ten languages to give an LLM exact context for inferring business rules, then a purpose-built engine fuzzes the running API with Hypothesis, shrinking every finding to a minimal, replayable example. | Python · Hypothesis · Tree-sitter · LLMs |
 | [**VibeTrip**](https://github.com/Porfolio-Pacheco-Thiago/vibe-trip) | Full-stack travel and dining discovery platform with proof-of-visit reviews. | Next.js · FastAPI · PostgreSQL |
 | [**Predictive models**](https://github.com/Porfolio-Pacheco-Thiago/machine-learning) | Machine learning and AI pipelines over complex analytical problems, from raw data to natural language. | Python · scikit-learn · XGBoost · TensorFlow |
 | [**El Zorro y las Ocas**](https://github.com/Porfolio-Pacheco-Thiago/assembly-game) | Two-player terminal board game in x86-64 assembly. | NASM · libc |
@@ -33,7 +33,7 @@ work, and run systems at scale to find out what actually breaks.
 
 **Data:** Python · SQL · Apache Spark / PySpark · Databricks · Azure (ADLS Gen2) · AWS Kinesis · DynamoDB · Cloudera (Hive, Impala, Kudu)
 
-**AI:** LLM APIs (Anthropic, OpenAI, Gemini, DeepSeek) · PyTorch · TensorFlow · scikit-learn
+**AI:** LLM APIs (OpenAI, Anthropic, Gemini) · PyTorch · TensorFlow · scikit-learn
 
 **Systems:** Rust · Go · Java · C · Docker · RabbitMQ · PostgreSQL · Cassandra · GitLab
 
