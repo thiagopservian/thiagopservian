@@ -1,0 +1,37 @@
+name: panda contributions
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/**']
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      # The grid is the bamboo: from bare ground to bright leaves.
+      - uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/panda-contributions.svg?palette=github-light&color_dots=#ebedf0,#b7f0cd,#6fdc9c,#2fbf71,#0a8f4a
+            dist/panda-contributions-dark.svg?palette=github-dark&color_dots=#161b22,#0b3b22,#0f6d3a,#00b85c,#00e676
+
+      - name: Snake → panda
+        run: python3 .github/scripts/panda_snake.py dist/*.svg
+
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
