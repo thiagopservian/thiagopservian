@@ -13,8 +13,8 @@ work, and run systems at scale to find out what actually breaks.
 ## Now
 
 - Building and scaling Toyota's vehicle telemetry pipeline — 250 GB/week of sensor data,
-  daily ingestion in Databricks Workflows, processing in PySpark — and designing its
-  migration to a multi-cloud ingestion architecture (Azure + AWS Kinesis), in a team of two.
+  daily ingestion in Databricks Workflows, processing in PySpark — and, in a team of two,
+  designing a new multi-cloud ingestion architecture (Azure + AWS Kinesis) built from scratch.
 - Teaching at the university I graduated from: Theory of Algorithms (FIUBA), and project
   mentoring for Software Engineering II.
 
